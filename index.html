@@ -4,74 +4,255 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>MediaFlow — Privacy Policy</title>
+<title>MediaFlow | Privacy Policy</title>
+<meta name="description" content="MediaFlow application privacy policy and data protection practices.">
 <style>
+* { box-sizing: border-box; }
 body {
-  font-family: system-ui, sans-serif;
-  background: #f5f7fa;
-  color: #172033;
-  line-height: 1.7;
   margin: 0;
+  background: #f4f6f9;
+  color: #172033;
+  font-family: system-ui, -apple-system, sans-serif;
+  line-height: 1.75;
 }
-main {
-  max-width: 800px;
+header {
+  background: #142033;
+  color: white;
+  padding: 48px 24px;
+}
+header div, main {
+  max-width: 860px;
   margin: auto;
-  padding: 40px 24px;
 }
-h1 { font-size: 42px; }
-h2 { margin-top: 32px; }
-a { color: #2459cc; }
-section {
+h1 {
+  font-size: 44px;
+  margin: 0;
+  letter-spacing: -1.5px;
+}
+header p { color: #cbd5e1; }
+main { padding: 32px 20px; }
+article {
   background: white;
-  padding: 28px;
+  padding: clamp(20px, 5vw, 40px);
   border-radius: 16px;
+  border: 1px solid #e2e8f0;
+}
+h2 { font-size: 28px; }
+h3 {
+  font-size: 19px;
+  margin-top: 32px;
+}
+a {
+  color: #2459cc;
+  overflow-wrap: anywhere;
+}
+footer {
+  text-align: center;
+  color: #64748b;
+  padding: 24px;
+  font-size: 13px;
+}
+.date {
+  color: #64748b;
+  font-size: 14px;
 }
 </style>
 </head>
 <body>
-<main>
+
+<header>
+<div>
 <h1>MediaFlow</h1>
 <p>AI-assisted content management and analytics.</p>
-<section>
+</div>
+</header>
+
+<main>
+<article>
+
 <h2>Privacy Policy</h2>
-<p>Effective date: December 31, 2026.</p>
+<p class="date">Last updated: December 31, 2026</p>
 
-<h2>1. About MediaFlow</h2>
-<p>MediaFlow is an internal application under development for managing educational content, scheduling Pins and analyzing the performance of authorized Pinterest business accounts.</p>
+<h3>1. Application and operator</h3>
 
-<h2>2. Information processed</h2>
-<p>When authorized, the application may process account identifiers, board information, Pin content, publication schedules, performance metrics and OAuth authorization tokens.</p>
+<p>MediaFlow is an independent content management application currently under development by Alexander Vorontsov.</p>
 
-<h2>3. Purpose of processing</h2>
-<p>Information is intended to be used for content publishing, scheduling, account management, performance reporting and application security.</p>
+<p>The application is intended for internal business use, including the preparation, scheduling and publication of original educational content and the analysis of authorized Pinterest business accounts.</p>
 
-<h2>4. Data sharing</h2>
-<p>MediaFlow is not intended to sell personal data or provide third parties with unauthorized access to Pinterest account information. Any service providers used must be limited to necessary application functions and comply with applicable requirements.</p>
+<p>MediaFlow is not affiliated with, endorsed by or sponsored by Pinterest.</p>
 
-<h2>5. Data security</h2>
-<p>The application is designed to use authorized API access, restricted permissions and secure storage of credentials. Access tokens must not be published in public repositories.</p>
+<h3>2. Scope of this policy</h3>
 
-<h2>6. Retention and deletion</h2>
-<p>Account information will be retained only as necessary for authorized application functions and applicable legal obligations. Users may request deletion of stored account information and revoke application access through Pinterest account settings.</p>
+<p>This policy describes the intended data processing practices of MediaFlow and the safeguards required before production use.</p>
 
-<h2>7. User rights</h2>
-<p>Users may request access, correction or deletion of their personal information, subject to applicable law.</p>
+<p>The application will only access Pinterest account information after obtaining the necessary permissions and authorization through the official Pinterest API.</p>
 
-<h2>8. Third-party services</h2>
-<p>Pinterest services are subject to the
-<a href="https://policy.pinterest.com/en/privacy-policy">
-Pinterest Privacy Policy</a>.</p>
+<h3>3. Information processed</h3>
 
-<h2>9. Contact</h2>
-<p>Application operator: Alexander Vorontsov.</p>
-<p>Privacy inquiries:
-<a href="mailto:avoroncov913@gmail.com">
-avoroncov913@gmail.com</a></p>
+<p>Subject to the permissions granted, MediaFlow may process:</p>
 
-<h2>10. Policy updates</h2>
-<p>This policy will be updated before production use to reflect actual data processing practices, service providers and retention periods.</p>
-</section>
-<p>MediaFlow — Independent content management project.</p>
+<ul>
+<li>Pinterest account identifiers and authorized profile information.</li>
+<li>Board identifiers, names and descriptions.</li>
+<li>Pin identifiers, titles, descriptions, images and destination links.</li>
+<li>Publication schedules and approval records.</li>
+<li>Account and content performance metrics.</li>
+<li>OAuth access and refresh tokens.</li>
+<li>Technical logs required for security and troubleshooting.</li>
+<li>Contact information provided directly to the application operator.</li>
+</ul>
+
+<p>MediaFlow is not intended to collect Pinterest passwords, payment information, private messages or sensitive personal information.</p>
+
+<h3>4. Purpose of data processing</h3>
+
+<p>Information will be processed only for legitimate and authorized application functions, including:</p>
+
+<ul>
+<li>Preparing original educational content.</li>
+<li>Managing authorized Pins and boards.</li>
+<li>Scheduling and publishing approved content.</li>
+<li>Generating performance reports.</li>
+<li>Measuring engagement and outbound traffic.</li>
+<li>Maintaining application security and reliability.</li>
+<li>Complying with applicable legal obligations.</li>
+</ul>
+
+<h3>5. Authorization and user control</h3>
+
+<p>Access to Pinterest accounts will require authorization through Pinterest OAuth. MediaFlow will request only the permissions necessary for its approved functions.</p>
+
+<p>Users will retain control over connected accounts and content publication. The application will obtain the approvals required by applicable Pinterest developer policies before publishing or modifying content.</p>
+
+<p>Authorization may be revoked through Pinterest account settings at any time.</p>
+
+<h3>6. Legal basis for processing</h3>
+
+<p>Where applicable, personal information will be processed on the basis of valid consent, the provision of requested services, legitimate interests in application security and operation, or compliance with legal obligations.</p>
+
+<p>The applicable legal basis will depend on the nature of the processing and the relevant jurisdiction.</p>
+
+<h3>7. Artificial intelligence</h3>
+
+<p>MediaFlow may use artificial intelligence to assist with drafting original content, preparing descriptions and supporting editorial workflows.</p>
+
+<p>Pinterest API data will not be used to train, fine-tune or develop artificial intelligence or machine learning models unless expressly permitted by Pinterest and applicable law.</p>
+
+<p>Pinterest API data will not be transferred to external AI services unless such processing is authorized and complies with applicable Pinterest requirements.</p>
+
+<p>AI-generated content will be subject to appropriate review and approval procedures.</p>
+
+<h3>8. Data sharing and third parties</h3>
+
+<p>MediaFlow will not sell, rent or disclose Pinterest account information to unauthorized third parties.</p>
+
+<p>Where necessary and permitted, limited information may be processed by authorized infrastructure or service providers supporting application functionality.</p>
+
+<p>Any such processing must comply with applicable confidentiality, security and data protection requirements.</p>
+
+<p>Information may also be disclosed where required by applicable law or a valid legal obligation.</p>
+
+<h3>9. Data storage and retention</h3>
+
+<p>Information obtained through the Pinterest API will be retained only for authorized purposes and for the period permitted by applicable Pinterest developer requirements.</p>
+
+<p>MediaFlow will not retain Pinterest API data indefinitely or maintain unauthorized archives of such information.</p>
+
+<p>Data that is no longer necessary will be deleted or, where permitted, anonymized.</p>
+
+<p>Following a valid deletion request, revocation of authorization or termination of access, affected Pinterest data will be deleted within the applicable required period, and no later than 30 days where this deadline applies. Shorter mandatory deadlines will take precedence.</p>
+
+<h3>10. Data security</h3>
+
+<p>Before production use, MediaFlow will implement appropriate technical and organizational safeguards, including:</p>
+
+<ul>
+<li>Encrypted HTTPS communications.</li>
+<li>Protected storage of authorization credentials.</li>
+<li>Restricted access to account information.</li>
+<li>Minimum necessary API permissions.</li>
+<li>Secure management of access and refresh tokens.</li>
+<li>Procedures for identifying and responding to security incidents.</li>
+</ul>
+
+<p>API secrets, access tokens and private credentials must never be published in public source code repositories.</p>
+
+<p>No electronic storage or transmission method can be guaranteed to be completely secure.</p>
+
+<h3>11. Security incidents</h3>
+
+<p>Suspected unauthorized access, disclosure or loss of protected information will be investigated promptly.</p>
+
+<p>Where required, affected users, Pinterest and competent authorities will be notified within the applicable deadlines.</p>
+
+<h3>12. User rights</h3>
+
+<p>Subject to applicable law, individuals may have the right to:</p>
+
+<ul>
+<li>Request access to their personal information.</li>
+<li>Request correction of inaccurate information.</li>
+<li>Request deletion of personal information.</li>
+<li>Withdraw consent where processing relies on consent.</li>
+<li>Object to or request restriction of processing.</li>
+<li>Request data portability where applicable.</li>
+<li>Submit a complaint to a competent data protection authority.</li>
+</ul>
+
+<p>Requests may be submitted using the contact details provided below.</p>
+
+<h3>13. Account disconnection and data deletion</h3>
+
+<p>Users may disconnect MediaFlow by revoking its access in their Pinterest account settings.</p>
+
+<p>Requests for deletion of application-held information may also be submitted by email.</p>
+
+<p>MediaFlow will stop unauthorized processing following disconnection and remove affected information in accordance with applicable Pinterest requirements and legal obligations.</p>
+
+<h3>14. International data transfers</h3>
+
+<p>If personal information is transferred across national borders, such transfers must comply with applicable data protection laws and any required transfer safeguards.</p>
+
+<p>Hosting locations and relevant service providers will be documented before production processing begins.</p>
+
+<h3>15. Cookies and website analytics</h3>
+
+<p>This informational website does not include application-operated advertising trackers, analytics scripts or tracking cookies.</p>
+
+<p>The website is hosted through GitHub Pages. The hosting provider may process technical information in accordance with its own privacy practices.</p>
+
+<h3>16. Third-party policies</h3>
+
+<p>Use of Pinterest and its API is subject to applicable Pinterest policies and developer requirements.</p>
+
+<ul>
+<li><a href="https://policy.pinterest.com/en/privacy-policy">Pinterest Privacy Policy</a></li>
+<li><a href="https://developers.pinterest.com/terms/">Pinterest Developer and API Terms</a></li>
+<li><a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHub Privacy Statement</a></li>
+</ul>
+
+<h3>17. Changes to this policy</h3>
+
+<p>This policy may be updated to reflect changes in application functionality, data processing practices, Pinterest requirements or applicable law.</p>
+
+<p>Before production use, this policy will be reviewed and updated to identify actual processing activities, service providers, retention periods and applicable legal requirements.</p>
+
+<h3>18. Contact information</h3>
+
+<p>Application: MediaFlow</p>
+
+<p>Operator: Alexander Vorontsov</p>
+
+<p>Privacy inquiries and data deletion requests:</p>
+
+<p><a href="mailto:avoroncov913@gmail.com">avoroncov913@gmail.com</a></p>
+
+</article>
 </main>
+
+<footer>
+MediaFlow &copy; 2026. Independent content management project.
+</footer>
+
 </body>
 </html>
